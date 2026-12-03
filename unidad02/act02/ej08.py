@@ -1,3 +1,11 @@
+# Este script calcula el tiempo aproximado que se tardará en descargar un fichero según su tamaño
+# y la velocidad de la conexión a Internet. Solicita al usuario el tamaño del fichero, su unidad
+# de medida (MB, GB o TB) y la velocidad de descarga en megabits por segundo (Mb/s).
+# Mediante una estructura match-case, convierte el tamaño del fichero a megabytes (MB).
+# Después, comprueba que la unidad sea válida y que la velocidad sea mayor que cero.
+# Si los datos son correctos, calcula el tiempo de descarga en segundos y lo convierte
+# en horas, minutos y segundos. Finalmente, muestra el tiempo estimado y, si la descarga
+# dura una hora o más, recomienda programarla para la noche.
 tamano = float(input("Tamaño del fichero: "))
 unidad = input("Unidad (MB, GB o TB): ").upper()
 velocidad = float(input("Velocidad de la conexión (Mb/s): "))

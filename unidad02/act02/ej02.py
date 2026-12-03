@@ -1,3 +1,8 @@
+# Este script calcula el coste total de un servicio técnico en función de las horas de trabajo
+# realizadas y de si el cliente tiene contratado un servicio de mantenimiento. Establece un mínimo
+# de una hora facturable, calcula el coste de la mano de obra y añade los gastos de desplazamiento
+# únicamente si el cliente no tiene contrato de mantenimiento. Finalmente, calcula el subtotal,
+# aplica el IVA del 21 % y muestra por pantalla el desglose de todos los costes y el precio total.
 HORA_MINIMA=1
 PRECIO_HORA=25
 IVA=0.21

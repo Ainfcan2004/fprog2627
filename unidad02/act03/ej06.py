@@ -1,3 +1,9 @@
+# Este script solicita al usuario su edad y comprueba que el dato introducido sea un número
+# entero. Si no lo es, muestra un mensaje de error. Si el dato es correcto, convierte el texto
+# en un número entero y comprueba que la edad no supere los 120 años. Después, clasifica la edad
+# en diferentes etapas de la vida: infancia (hasta 11 años), adolescencia (de 12 a 17 años),
+# edad adulta (de 18 a 64 años) y jubilación (65 años o más). Finalmente, muestra la etapa
+# correspondiente o un mensaje de error si la edad no es válida.
 edad_texto = input("Edad: ").strip()
 
 if not edad_texto.isdigit():

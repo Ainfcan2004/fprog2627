@@ -1,3 +1,7 @@
+# Este script calcula el porcentaje de espacio ocupado en un disco a partir de su capacidad total y
+# la capacidad utilizada, ambas introducidas por el usuario. Compara el porcentaje obtenido con dos
+# límites establecidos: uno de aviso (90 %) y otro de capacidad completa (100 %). Finalmente, muestra
+# el porcentaje de ocupación y un mensaje indicando si el disco está casi lleno o si tiene espacio suficiente.
 LIMITE_AVISO=90
 LIMITE_COMPLETO=100
 

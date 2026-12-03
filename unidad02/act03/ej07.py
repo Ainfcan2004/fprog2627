@@ -1,3 +1,12 @@
+# Este script clasifica automáticamente una incidencia informática según la descripción
+# del problema introducida por el usuario. Primero, elimina los espacios sobrantes y
+# convierte la descripción a minúsculas para facilitar la búsqueda de palabras clave.
+# Según las palabras encontradas, asigna la incidencia a un departamento: Cuentas de usuario,
+# Periféricos, Redes o Soporte general si no coincide con ninguna categoría.
+# Después, determina la prioridad de la incidencia: será ALTA si contiene la palabra
+# "urgente" o si toda la descripción está escrita en mayúsculas; en caso contrario,
+# tendrá prioridad normal. Finalmente, muestra por pantalla el departamento asignado
+# y la prioridad de la incidencia.
 descripcion = input("Describe el problema: ").strip()
 
 descripcion_minusculas = descripcion.lower()

@@ -1,3 +1,11 @@
+# Este script comprueba si una nueva contraseña cumple una serie de requisitos de seguridad.
+# Solicita al usuario su nombre de usuario y la contraseña que desea establecer. Después,
+# verifica que la contraseña tenga al menos 8 caracteres, que no contenga espacios, que no
+# esté formada únicamente por números o letras y que incluya al menos una letra mayúscula.
+# También comprueba que la contraseña no contenga el nombre de usuario.
+# Si alguna condición no se cumple, muestra el mensaje de error correspondiente.
+# Si todas las comprobaciones son correctas, indica que la contraseña es válida y clasifica
+# su nivel de seguridad: fuerte si tiene 12 caracteres o más, y aceptable si tiene menos.
 LONGITUD_MINIMA = 8
 LONGITUD_FUERTE = 12
 
